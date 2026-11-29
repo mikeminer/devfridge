@@ -4,7 +4,7 @@ title: "Protocol adoption and PASTA LP evidence"
 description: "DevFridge investor knowledge: Protocol adoption and PASTA LP evidence"
 resource: "https://connect.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-11-28T15:29:56Z"
+timestamp: "2026-11-29T15:31:43Z"
 generated: true
 ---
 
@@ -14,7 +14,7 @@ Evidence for community leaders evaluating a DevFridge integration. Counts are ob
 
 ## Activity
 
-ok · last successful observation: 2026-11-28T15:29:56Z · last attempt: 2026-11-28T15:29:56Z.
+ok · last successful observation: 2026-11-29T15:31:43Z · last attempt: 2026-11-29T15:31:43Z.
 
 ```json
 {
@@ -25,14 +25,14 @@ ok · last successful observation: 2026-11-28T15:29:56Z · last attempt: 2026-11
   "open_lock_accounts": 122,
   "program": "9RY54dNPYTzDyh3TfFqDdt2b2KMM56KW1tw9erRTGQo6",
   "scope": "Currently open accounts, including expired unclaimed locks. Claimed/closed accounts are absent; these are not lifetime adoption counts.",
-  "slot": 475004201,
+  "slot": 475409614,
   "unique_mints": 23
 }
 ```
 
 ## Lp
 
-ok · last successful observation: 2026-11-28T15:29:56Z · last attempt: 2026-11-28T15:29:56Z.
+ok · last successful observation: 2026-11-29T15:31:43Z · last attempt: 2026-11-29T15:31:43Z.
 
 ```json
 {
@@ -43,7 +43,7 @@ ok · last successful observation: 2026-11-28T15:29:56Z · last attempt: 2026-11
   "mint_authority": "5o5JBdWZd3zKE3JC8Tb81D3bph7bwxftvwLLRoZ1EqL5",
   "owner_program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
   "pool": "5o5JBdWZd3zKE3JC8Tb81D3bph7bwxftvwLLRoZ1EqL5",
-  "slot": 475004204,
+  "slot": 475409614,
   "supply_base_units": "21273673605",
   "zero_supply": false
 }
@@ -51,7 +51,7 @@ ok · last successful observation: 2026-11-28T15:29:56Z · last attempt: 2026-11
 
 ## Reported Stats
 
-stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-11-28T15:29:56Z.
+stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-11-29T15:31:43Z.
 
 ```json
 {
