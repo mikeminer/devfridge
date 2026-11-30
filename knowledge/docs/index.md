@@ -4,7 +4,7 @@ title: "All documentation references"
 description: "DevFridge investor knowledge: All documentation references"
 resource: "https://docs.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-11-29T15:31:43Z"
+timestamp: "2026-11-30T19:10:02Z"
 generated: true
 ---
 
