@@ -4,7 +4,7 @@ title: "Embed the Fridge badge"
 description: "DevFridge investor knowledge: Embed the Fridge badge"
 resource: "https://docs.devfridge.cool/badge"
 tags: ["devfridge", "investors"]
-timestamp: "2026-11-30T19:10:02Z"
+timestamp: "2026-12-02T02:24:47Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/badge) · stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-11-30T19:10:02Z.
+[Canonical page](https://docs.devfridge.cool/badge) · stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-12-02T02:24:47Z.
 
 BADGE
 
