@@ -4,7 +4,7 @@ title: "MoonZarella (solana)"
 description: "DevFridge investor knowledge: MoonZarella (solana)"
 resource: "https://solscan.io/token/6ZbWBzH9TyQdGhhxjJ573M9p59SVfRaX25FCFY3spump"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-03T07:15:54Z"
+timestamp: "2026-12-04T14:49:32Z"
 generated: true
 ---
 
@@ -18,7 +18,7 @@ generated: true
 
 **Identity:** `solana:6ZbWBzH9TyQdGhhxjJ573M9p59SVfRaX25FCFY3spump`
 
-Registry status: stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-12-03T07:15:54Z.
+Registry status: stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-12-04T14:49:32Z.
 
 ## Role and holder rights
 
@@ -26,14 +26,14 @@ Brainrot character/community token in the official DevFridge collection. Review 
 
 ## On-chain observation
 
-ok · last successful observation: 2026-12-03T07:15:54Z · last attempt: 2026-12-03T07:15:54Z.
+ok · last successful observation: 2026-12-04T14:49:32Z · last attempt: 2026-12-04T14:49:32Z.
 
 | Field | Observation |
 | --- | --- |
 | Total supply at observation | 1000000000 |
 | Supply in base units | `1000000000000000` |
 | Decimals | 6 |
-| Finalized slot | 476883665 |
+| Finalized slot | 477413394 |
 | Token program | `TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb` |
 | Token-2022 | True |
 | Mint authority | None at observation |
@@ -68,7 +68,7 @@ Total supply is not circulating supply. Do not add supplies across networks or a
 
 ## Market and concentration evidence
 
-ok · last successful observation: 2026-12-03T07:15:54Z · last attempt: 2026-12-03T07:15:54Z.
+ok · last successful observation: 2026-12-04T14:49:32Z · last attempt: 2026-12-04T14:49:32Z.
 
 ```json
 {
