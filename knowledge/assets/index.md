@@ -4,7 +4,7 @@ title: "Asset registry"
 description: "DevFridge investor knowledge: Asset registry"
 resource: "https://connect.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-10T22:39:41Z"
+timestamp: "2026-12-11T23:27:41Z"
 generated: true
 ---
 
@@ -15,4 +15,4 @@ generated: true
 - [Solana](./solana/index.md)
 - [Robinhood Chain](./robinhood/index.md)
 
-stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-12-10T22:39:41Z. Address replacements/removals require a reviewed change to the pinned identities in config.json.
+stale · last successful observation: 2026-11-11T14:20:17Z · last attempt: 2026-12-11T23:27:41Z. Address replacements/removals require a reviewed change to the pinned identities in config.json.
