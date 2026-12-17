@@ -4,7 +4,7 @@ title: "Too many tokens? Fridge them."
 description: "DevFridge investor knowledge: Too many tokens? Fridge them."
 resource: "https://docs.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-16T17:13:13Z"
+timestamp: "2026-12-17T13:00:33Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool) · ok · last successful observation: 2026-12-16T17:13:13Z · last attempt: 2026-12-16T17:13:13Z.
+[Canonical page](https://docs.devfridge.cool) · ok · last successful observation: 2026-12-17T13:00:33Z · last attempt: 2026-12-17T13:00:33Z.
 
 DOCS
 

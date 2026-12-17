@@ -4,7 +4,7 @@ title: "@frigopastabot"
 description: "DevFridge investor knowledge: @frigopastabot"
 resource: "https://docs.devfridge.cool/bot"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-16T17:13:13Z"
+timestamp: "2026-12-17T13:00:33Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/bot) · ok · last successful observation: 2026-12-16T17:13:13Z · last attempt: 2026-12-16T17:13:13Z.
+[Canonical page](https://docs.devfridge.cool/bot) · ok · last successful observation: 2026-12-17T13:00:33Z · last attempt: 2026-12-17T13:00:33Z.
 
 TELEGRAM BOT
 

@@ -4,7 +4,7 @@ title: "Official contacts and team"
 description: "DevFridge investor knowledge: Official contacts and team"
 resource: "https://connect.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-16T17:13:13Z"
+timestamp: "2026-12-17T13:00:33Z"
 generated: true
 ---
 
