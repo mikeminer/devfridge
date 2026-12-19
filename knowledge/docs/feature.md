@@ -4,7 +4,7 @@ title: "Feature a Solana memecoin"
 description: "DevFridge investor knowledge: Feature a Solana memecoin"
 resource: "https://docs.devfridge.cool/feature"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-18T12:43:00Z"
+timestamp: "2026-12-19T12:03:06Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/feature) · ok · last successful observation: 2026-12-18T12:43:00Z · last attempt: 2026-12-18T12:43:00Z.
+[Canonical page](https://docs.devfridge.cool/feature) · ok · last successful observation: 2026-12-19T12:03:06Z · last attempt: 2026-12-19T12:03:06Z.
 
 GET FEATURED
 
