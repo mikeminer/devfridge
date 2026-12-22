@@ -4,7 +4,7 @@ title: "Sources and evidence hierarchy"
 description: "DevFridge investor knowledge: Sources and evidence hierarchy"
 resource: "https://connect.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-21T15:16:28Z"
+timestamp: "2026-12-22T13:59:15Z"
 generated: true
 ---
 

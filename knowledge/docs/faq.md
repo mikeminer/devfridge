@@ -4,7 +4,7 @@ title: "Scanner, Feature, and Fridge questions"
 description: "DevFridge investor knowledge: Scanner, Feature, and Fridge questions"
 resource: "https://docs.devfridge.cool/faq"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-21T15:16:28Z"
+timestamp: "2026-12-22T13:59:15Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/faq) · ok · last successful observation: 2026-12-21T15:16:28Z · last attempt: 2026-12-21T15:16:28Z.
+[Canonical page](https://docs.devfridge.cool/faq) · ok · last successful observation: 2026-12-22T13:59:15Z · last attempt: 2026-12-22T13:59:15Z.
 
 FAQ
 

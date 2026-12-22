@@ -4,7 +4,7 @@ title: "DevFridge World — the game guide"
 description: "DevFridge investor knowledge: DevFridge World — the game guide"
 resource: "https://docs.devfridge.cool/world"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-21T15:16:28Z"
+timestamp: "2026-12-22T13:59:15Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/world) · ok · last successful observation: 2026-12-21T15:16:28Z · last attempt: 2026-12-21T15:16:28Z.
+[Canonical page](https://docs.devfridge.cool/world) · ok · last successful observation: 2026-12-22T13:59:15Z · last attempt: 2026-12-22T13:59:15Z.
 
 WORLD / COLD STORAGE
 

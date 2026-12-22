@@ -4,7 +4,7 @@ title: "GmGnocco (solana)"
 description: "DevFridge investor knowledge: GmGnocco (solana)"
 resource: "https://solscan.io/token/8RBcBZkdM8U4eoAi1MsftW7RcXYryobawfPz3Nuupump"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-21T15:16:28Z"
+timestamp: "2026-12-22T13:59:15Z"
 generated: true
 ---
 
@@ -18,7 +18,7 @@ generated: true
 
 **Identity:** `solana:8RBcBZkdM8U4eoAi1MsftW7RcXYryobawfPz3Nuupump`
 
-Registry status: ok · last successful observation: 2026-12-21T15:16:28Z · last attempt: 2026-12-21T15:16:28Z.
+Registry status: ok · last successful observation: 2026-12-22T13:59:15Z · last attempt: 2026-12-22T13:59:15Z.
 
 ## Role and holder rights
 
@@ -26,14 +26,14 @@ Brainrot character/community token in the official DevFridge collection. Review 
 
 ## On-chain observation
 
-ok · last successful observation: 2026-12-21T15:16:28Z · last attempt: 2026-12-21T15:16:28Z.
+ok · last successful observation: 2026-12-22T13:59:15Z · last attempt: 2026-12-22T13:59:15Z.
 
 | Field | Observation |
 | --- | --- |
 | Total supply at observation | 1000000000 |
 | Supply in base units | `1000000000000000` |
 | Decimals | 6 |
-| Finalized slot | 484247412 |
+| Finalized slot | 484625131 |
 | Token program | `TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb` |
 | Token-2022 | True |
 | Mint authority | None at observation |
@@ -68,7 +68,7 @@ Total supply is not circulating supply. Do not add supplies across networks or a
 
 ## Market and concentration evidence
 
-ok · last successful observation: 2026-12-21T15:16:28Z · last attempt: 2026-12-21T15:16:28Z.
+ok · last successful observation: 2026-12-22T13:59:15Z · last attempt: 2026-12-22T13:59:15Z.
 
 ```json
 {
