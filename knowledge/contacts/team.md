@@ -4,7 +4,7 @@ title: "Team, CEO and leadership contacts"
 description: "DevFridge investor knowledge: Team, CEO and leadership contacts"
 resource: "https://team.devfridge.cool/"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-26T12:59:53Z"
+timestamp: "2026-12-27T13:14:25Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Project-published contact observations. Only team members with verified PASTA commitment at observation are indexed. Verification follows the Team tier amounts and original lock durations, including its one-day tolerance. It does not verify real-world identity. Check source dates.
 
-[Team site](https://team.devfridge.cool/) · [Public roster API](https://scan.devfridge.cool/api/team) · ok · last successful observation: 2026-12-26T12:59:53Z · last attempt: 2026-12-26T12:59:53Z.
+[Team site](https://team.devfridge.cool/) · [Public roster API](https://scan.devfridge.cool/api/team) · ok · last successful observation: 2026-12-27T13:14:25Z · last attempt: 2026-12-27T13:14:25Z.
 
 No members with a current verified commitment in the available observation.
 
