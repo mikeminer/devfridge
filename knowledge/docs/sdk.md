@@ -4,7 +4,7 @@ title: "Gate access with Fridge timelocks"
 description: "DevFridge investor knowledge: Gate access with Fridge timelocks"
 resource: "https://docs.devfridge.cool/sdk"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-27T13:14:25Z"
+timestamp: "2026-12-28T16:36:37Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/sdk) · ok · last successful observation: 2026-12-27T13:14:25Z · last attempt: 2026-12-27T13:14:25Z.
+[Canonical page](https://docs.devfridge.cool/sdk) · ok · last successful observation: 2026-12-28T16:36:37Z · last attempt: 2026-12-28T16:36:37Z.
 
 SDK
 
