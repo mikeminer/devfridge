@@ -4,7 +4,7 @@ title: "Solana assets"
 description: "DevFridge investor knowledge: Solana assets"
 resource: "https://connect.devfridge.cool"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-28T16:36:37Z"
+timestamp: "2026-12-29T14:59:20Z"
 generated: true
 ---
 
