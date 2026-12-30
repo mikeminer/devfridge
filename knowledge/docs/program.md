@@ -4,7 +4,7 @@ title: "Program IDs and fees"
 description: "DevFridge investor knowledge: Program IDs and fees"
 resource: "https://docs.devfridge.cool/program"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-29T14:59:20Z"
+timestamp: "2026-12-30T14:17:34Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/program) · ok · last successful observation: 2026-12-29T14:59:20Z · last attempt: 2026-12-29T14:59:20Z.
+[Canonical page](https://docs.devfridge.cool/program) · ok · last successful observation: 2026-12-30T14:17:34Z · last attempt: 2026-12-30T14:17:34Z.
 
 ON-CHAIN
 
