@@ -4,7 +4,7 @@ title: "Security and responsible disclosure"
 description: "DevFridge investor knowledge: Security and responsible disclosure"
 resource: "https://docs.devfridge.cool/security"
 tags: ["devfridge", "investors"]
-timestamp: "2026-12-31T14:30:01Z"
+timestamp: "2027-01-01T14:56:24Z"
 generated: true
 ---
 
@@ -12,7 +12,7 @@ generated: true
 
 Published documentation snapshot; source claims are not independent verification.
 
-[Canonical page](https://docs.devfridge.cool/security) · ok · last successful observation: 2026-12-31T14:30:01Z · last attempt: 2026-12-31T14:30:01Z.
+[Canonical page](https://docs.devfridge.cool/security) · ok · last successful observation: 2027-01-01T14:56:24Z · last attempt: 2027-01-01T14:56:24Z.
 
 SECURITY
 
